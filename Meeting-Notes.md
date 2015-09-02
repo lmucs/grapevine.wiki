@@ -2,6 +2,7 @@
 ##Class
 * Went over 401 class [syllabus](http://cs.lmu.edu/~ray/classes/se/syllabus/)
 * Glanced over [K'tah wiki](https://github.com/rtoal/ktah/wiki)
+* xkcd of the Day: [Understanding Flow Charts](https://xkcd.com/518/)
 * Listed possible project ideas: 
   * Service organization app
   * Autonomous zero-knowledge reasonably secure point-to-point easy-to-use encryption in transit (maybe)
@@ -15,13 +16,14 @@
   * Social chore/activity manager  
 * Homework:
   * Begin reading Uncle Bob’s Clean Code (ongoing)
+  * Read Katah’s meeting class notes
   * Read essay on frequently forgotten facts about software development
   * Self-organize
   * Come up with a catchy name  
 
 ##Meeting
 * **Group:** Nicole Anguiano, Cameron Billingham, Juan Carrillo, Jeff Fennell, Matt Flickner, Joaquin Loustau, and Rachel Rivera  
-* **Absentees:** Nicole Anguiano, Joaquin Loustau  
+* **Absentees:** Nicole Anguiano, Joaquin Loustau 
 * **App Idea:** Calendar produced by monitoring social networks  
 * **App Objectives:**
   * login
@@ -39,6 +41,6 @@
   * Twitter API Exploration: Juan
   * Facebook API Exploration: Jeff and Matt
   * Google Calendar API Exploration: Rachel
-  * Natural Language Processing API/Framework Exploration: Cameron
+  * Natural Language Processing API/Framework Exploration: Cameron and Joaquin
 
-Nicole and Joaquin: choose at least one to research before next meeting
+Nicole: choose at least one to research before next meeting
