@@ -16,7 +16,7 @@
   * Social chore/activity manager  
 * Homework:
   * Begin reading Uncle Bob’s Clean Code (ongoing)
-  * Read Katah’s meeting class notes
+  * Read K'tah’s meeting class notes
   * Read essay on frequently forgotten facts about software development
   * Self-organize
   * Come up with a catchy name  
