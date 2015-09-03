@@ -7,3 +7,5 @@ Welcome to the social-feed-calendar wiki!
 #Task Tracking#
 
 #Git Workflow#
+
+#Tutorials/Resources#
