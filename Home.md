@@ -1,6 +1,6 @@
 Welcome to the social-feed-calendar wiki!
 
-#architecture#
+#Architecture#
 
 #Build Tools Setup
 
