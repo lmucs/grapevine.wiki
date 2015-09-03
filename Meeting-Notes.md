@@ -47,6 +47,6 @@ Nicole: choose at least one to research before next meeting
 
 #Tuesday, September 3, 2015
 ##Pre-class Sync-up
-*<pre><code> <object data="/s/YOUR-RESUME-NAME.pdf" type="application/pdf" width="300" height="500">
-  alt : <a href="/s/YOUR-RESUME-NAME.pdf">YOUR-RESUME-NAME.pdf</a>
+*<pre><code> <object data="/s/Users/jloustau/Downloads/201509030953.pdf" type="application/pdf" width="300" height="500">
+  alt : <a href="/s//Users/jloustau/Downloads/201509030953.pdf">201509030953.pdf</a>
 </object></pre></code>
