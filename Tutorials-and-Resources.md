@@ -10,10 +10,10 @@
 * CoffeeScript
   * [Docs](http://coffeescript.org/)
   * [Beginner's Guide To CoffeeScript](http://blog.teamtreehouse.com/the-absolute-beginners-guide-to-coffeescript)
+  * [Understanding the Fat Arrow](http://webapplog.com/understanding-fat-arrows-in-coffeescript/)
 
 * Swift/iOS
   * [Swift Tutorial Quick Start](http://www.raywenderlich.com/74438/swift-tutorial-a-quick-start)
 
 * Android
   * [Docs/Tutorial](https://developer.android.com/training/index.html)
-
