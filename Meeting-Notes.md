@@ -46,7 +46,32 @@
 Nicole: choose at least one to research before next meeting
 
 #Tuesday, September 3, 2015
-##Pre-class Sync-up
-*<pre><code> <object data="/s/Users/jloustau/Downloads/201509030953.pdf" type="application/pdf" width="300" height="500">
-  alt : <a href="/s//Users/jloustau/Downloads/201509030953.pdf">201509030953.pdf</a>
-</object></pre></code>
+##Pre-class Sync-up/Class
+* **Initial Architecture Design**
+![](https://github.com/lmucs/social-feed-calendar/blob/master/images/initial-architecture-sketch.JPG)
+* **Research Results**
+  * Possible Text Analytics API: [Meaning Cloud](http://www.meaningcloud.com/)
+  * Twitter/Facebook API: will do updates through HTTP GETs instead of setting up feeds for now
+  * Google Calendar API: will explore more later; (other objectives have priority)
+
+* **Notes**
+  * Social Media API = priority
+  * Possible task tracking mechanisms: 
+    * [RallyDev](https://www.rallydev.com/)
+    * [AgileZen](http://www.agilezen.com/)
+    * [Pivotal Tracker](https://www.pivotaltracker.com/)
+  * Project Manager: Jeff?
+  * GitHub Workflow:
+    * Pull Requests (naming: `{your initials}/{feature name}`)
+    * Two people must review each PR before merging into master
+
+* **TODO**
+  * Meaning Cloud experimentation
+  * REST research; everyone come with a question
+  * Node.js/CoffeeScript tutorials
+  * look into [API Blueprint](https://apiblueprint.org/)
+  * Google web fundamentals course
+  * sketch out 2-3 milestones 
+  * Nicole: get Twitter API token
+
+
