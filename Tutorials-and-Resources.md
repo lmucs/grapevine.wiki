@@ -15,5 +15,5 @@
   * [Swift Tutorial Quick Start](http://www.raywenderlich.com/74438/swift-tutorial-a-quick-start)
 
 * Android
-  * [Android Docs/Tutorial](https://developer.android.com/training/index.html)
+  * [Docs/Tutorial](https://developer.android.com/training/index.html)
 
