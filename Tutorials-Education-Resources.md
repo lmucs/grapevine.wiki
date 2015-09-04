@@ -1,0 +1,16 @@
+* Node.js
+  * [Docs](https://nodejs.org/en/docs/)
+  * [Express](http://expressjs.com/)
+  * [Building a Restful API using Node and Express](https://scotch.io/tutorials/build-a-restful-api-using-node-and-express-4)
+  * [Tutorial](https://www.codeschool.com/courses/real-time-web-with-node-js)
+
+* Rest
+  * [What is rest](http://rest.elkstein.org/2008/02/what-is-rest.html)
+
+* CoffeeScript
+  * [Docs](http://coffeescript.org/)
+  * [Beginner's Guide To CoffeeScript](http://blog.teamtreehouse.com/the-absolute-beginners-guide-to-coffeescript)
+
+* Swift/iOS
+  * [Swift Tutorial Quick Start](http://www.raywenderlich.com/74438/swift-tutorial-a-quick-start)
+
