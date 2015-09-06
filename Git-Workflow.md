@@ -7,12 +7,12 @@ No commits are made to the master branch, but rather, are made to feature branch
     ```git checkout -b "new-task-name"```  
   
 1.  Add your features, commit your work.  
-    ```git add <file1>  
-    git add <file2>  
+    ```git add <file1>```  
+    ```git add <file2>```  
     .  
     .  
     .  
-    git commit -m "Commit message."```  
+    ```git commit -m "Commit message."```  
 1.  Push the changes to your branch.  
     ```git push origin new-task-name```  
 1.  Once you have committed and pushed all of your changes, and are satisfied with your work, open up a pull request.
