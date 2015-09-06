@@ -11,6 +11,7 @@
 * APIs and REST
   * [What is REST](http://rest.elkstein.org/2008/02/what-is-rest.html)
   * [Kin Lane's API Evangelist](http://apievangelist.com/)
+  * [Effective Design of RESTful APIs lynda.com Course](http://www.lynda.com/API-tutorials/Effective-Design-RESTful-APIs/166777-2.html_)
 
 * CoffeeScript
   * [Docs](http://coffeescript.org/)
@@ -22,3 +23,6 @@
 
 * Android
   * [Docs/Tutorial](https://developer.android.com/training/index.html)
+
+* D3
+  * [Course at lynda.com](http://www.lynda.com/D3js-tutorials/Data-Visualization-D3js/162449-2.html)
