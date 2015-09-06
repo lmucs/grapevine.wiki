@@ -5,9 +5,12 @@
   * [How to create a REST API with node.js](http://bigspaceship.github.io/blog/2014/05/14/how-to-create-a-rest-api-with-node-dot-js/)
   * [Tutorial](https://www.codeschool.com/courses/real-time-web-with-node-js)
   
+* JavaScript
+  * [Speaking JavaScript Book](http://speakingjs.com/)
 
-* Rest
-  * [What is rest](http://rest.elkstein.org/2008/02/what-is-rest.html)
+* APIs and REST
+  * [What is REST](http://rest.elkstein.org/2008/02/what-is-rest.html)
+  * [Kin Lane's API Evangelist](http://apievangelist.com/)
 
 * CoffeeScript
   * [Docs](http://coffeescript.org/)
