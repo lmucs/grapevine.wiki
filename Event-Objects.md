@@ -14,4 +14,4 @@ Event objects can optionally have the following properties:
 * Tags (food, sports, deadline, etc)
 * Start Time (hour, min)
 * Duration (requires the start time field)
-* Repetition? (Does the event repeat in a regular way?)
+* Repetition?
