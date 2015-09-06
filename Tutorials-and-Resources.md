@@ -11,7 +11,7 @@
 * APIs and REST
   * [What is REST](http://rest.elkstein.org/2008/02/what-is-rest.html)
   * [Kin Lane's API Evangelist](http://apievangelist.com/)
-  * [Effective Design of RESTful APIs lynda.com Course](http://www.lynda.com/API-tutorials/Effective-Design-RESTful-APIs/166777-2.html_)
+  * [Effective Design of RESTful APIs lynda.com Course](http://www.lynda.com/API-tutorials/Effective-Design-RESTful-APIs/166777-2.html)
 
 * CoffeeScript
   * [Docs](http://coffeescript.org/)
