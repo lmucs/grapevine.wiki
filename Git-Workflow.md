@@ -3,8 +3,8 @@ To keep a clean, working master branch, Grapevine follows the [Feature Branch Wo
 No commits are made to the master branch, but rather, are made to feature branches which are eventually merged into the master branch.  
 
 ##Process##
-1. Checkout a new branch from master. 
-    ```git checkout -b "new-task-name"```
+1. Checkout a new branch from master.   
+    ```git checkout -b "new-task-name"```  
   
 1.  Add your features, commit your work.  
     ```git add <file1>
@@ -12,9 +12,9 @@ No commits are made to the master branch, but rather, are made to feature branch
     .
     .
     .
-    git commit -m "Commit message."```
+    git commit -m "Commit message."```  
 1.  Push the changes to your branch.  
-    ```git push origin new-task-name```
+    ```git push origin new-task-name```  
 1.  Once you have committed and pushed all of your changes, and are satisfied with your work, open up a pull request.
     
 1.  Find at least two people on the team to review your pull request.  
