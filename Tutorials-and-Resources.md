@@ -6,7 +6,8 @@
   * [Tutorial](https://www.codeschool.com/courses/real-time-web-with-node-js)
   
 * JavaScript
-  * [Speaking JavaScript Book](http://speakingjs.com/)
+  * [Speaking JavaScript Book (ES5)](http://speakingjs.com/)
+  * [Exploring JavaScript Book (ES2015)](http://exploringjs/com)
 
 * APIs and REST
   * [What is REST](http://rest.elkstein.org/2008/02/what-is-rest.html)
@@ -17,6 +18,7 @@
   * [Docs](http://coffeescript.org/)
   * [Beginner's Guide To CoffeeScript](http://blog.teamtreehouse.com/the-absolute-beginners-guide-to-coffeescript)
   * [Understanding the Fat Arrow](http://webapplog.com/understanding-fat-arrows-in-coffeescript/)
+  * [You're Welcome JavaScript, signed CoffeeScript](https://www.pandastrike.com/posts/20150203-youre-welcome-javascript)
 
 * Swift/iOS
   * [Swift Tutorial Quick Start](http://www.raywenderlich.com/74438/swift-tutorial-a-quick-start)
