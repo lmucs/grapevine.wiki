@@ -7,7 +7,7 @@
   
 * JavaScript
   * [Speaking JavaScript Book (ES5)](http://speakingjs.com/)
-  * [Exploring JavaScript Book (ES2015)](http://exploringjs/com)
+  * [Exploring JavaScript Book (ES2015)](http://exploringjs.com)
 
 * APIs and REST
   * [What is REST](http://rest.elkstein.org/2008/02/what-is-rest.html)
