@@ -26,3 +26,6 @@
 
 * D3
   * [Course at lynda.com](http://www.lynda.com/D3js-tutorials/Data-Visualization-D3js/162449-2.html)
+* Twitter
+  * [Twitter API](https://dev.twitter.com/overview/documentation)
+  * [Console for testing requests](https://dev.twitter.com/rest/tools/console)
