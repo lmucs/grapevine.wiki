@@ -77,6 +77,7 @@ Nicole: choose at least one to research before next meeting
 #Sunday, September 6, 2015 
 ##Meeting - 11:00am
 * Present: everyone, Nicole and Juan through Hangouts
+* Decided on **GrapeVine** as name for our app
 * **Review of Node and building REST API**
   * Watched Node.js intro video [CodeSchool NodeJS](https://www.codeschool.com/courses/real-time-web-with-node-js)
   * Talked through Node.js npm and middleware
