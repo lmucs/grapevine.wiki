@@ -22,6 +22,7 @@
 
 ## Swift/iOS
   * [Swift Tutorial Quick Start](http://www.raywenderlich.com/74438/swift-tutorial-a-quick-start)
+  * [iOS Developer Library](https://developer.apple.com/library/ios/navigation/)
 
 ## Android
   * [Docs/Tutorial](https://developer.android.com/training/index.html)
