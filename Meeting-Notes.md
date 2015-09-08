@@ -85,4 +85,13 @@ Nicole: choose at least one to research before next meeting
     * [Microsoft SDL](https://www.microsoft.com/en-us/sdl/)
 * [Talked about Bobby Tables](https://xkcd.com/)
 ##Meeting
-*
+* Discussed ideas for event objects
+* Discussed NLP Apis
+* Discuss what we want to see in the calendar
+  * Hierarchy of views: Month > Week > Day > Events
+* TODO
+  * NLP Group should compile a list of tweets/posts and compare different NLP frameworks
+    * Discriminate between events and nonevents
+    * Identifies all relevant information (time, location, etc)
+  * Nicole will post calendar for us to see
+  * Juan will show some concept art
