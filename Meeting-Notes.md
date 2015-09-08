@@ -74,4 +74,15 @@ Nicole: choose at least one to research before next meeting
   * sketch out 2-3 milestones 
   * Nicole: get Twitter API token
 
-
+#Tuesday, September 8, 2015
+##Class
+* Alex Schneider gave a presentation on security.
+  * Threat Modeling - Identify potential vulnerabilities and define countermeasures 
+  * [OWASP Top 10 Vulnerabilities](https://www.owasp.org/index.php/Top_10_2013-Top_10)
+  * Don't forget to update your list of vulnerabilities as application grows!!!
+  * Resources
+    * [OWASP](https://www.owasp.org/index.php/Main_Page)
+    * [Microsoft SDL](https://www.microsoft.com/en-us/sdl/)
+* [Talked about Bobby Tables](https://xkcd.com/
+##Meeting
+*
