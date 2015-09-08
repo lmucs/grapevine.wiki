@@ -5,7 +5,7 @@ Google has its own dedicated IDE, built on top of IntelliJ, called [Android Stud
 1. Open up the root directory for the Android client in android studio. You then should see the project appear on the left hand side of the screen.  
 1. There are two options for running the app. You can use Android Studio to either install the app on an Android Device plugged in to your computer, or run an emulator on your computer simulating an Android device.
   * Running on Android Device     
-    1. In order to install an app on a physical device, you first need to enable developer options on the   device. Follow the instructions for doing so [here] (http://developer.android.com/tools/device.html) under the section called "Enabling On-device Developer Options".  
+    1. In order to install an app on a physical device, you first need to enable developer options on the   device. Follow the instructions for doing so [here] (http://developer.android.com/tools/device.html#developer-device-options).
     1. Under the Developer options, enable "USB debugging". This allows you to install the app and debug without having to give confirmation each time you re-install and run the app from Android Studio. 
     1. In the menu bar in Android Studio, click either the run or debug button (the green sideways arrow, or the bug picture at the top.  
     1. A screen will pop up saying "Choose device", and the device plugged into the computer should appear.
@@ -13,7 +13,7 @@ Google has its own dedicated IDE, built on top of IntelliJ, called [Android Stud
   *Running on a virtual device
   Running the app on a virtual device is not only good if you don't have an android device, but it also allows you to simulate how the app will behave and look on a variety of hardware architectures and screen sizes, which is very important in the diverse Android ecosphere.  
     1. Most Intel and AMD processors made during the past few years support Hardware Virtualization Technology, which allows for bbetter support of virtual machines. Follow the instructions [here](http://www.sysprobs.com/disable-enable-virtualization-technology-bios) if you have an AMD or Intel processor for virtual devices to run much more smoothly.  
-    ``Note: If you are developing on a Linux machine, you have to take [a few additional steps](http://developer.android.com/tools/devices/emulator.html#vm-linux) to enable VM acceleration.``
+    ``Note: If you are developing on a Linux machine, you have to take`` [a few additional steps](http://developer.android.com/tools/devices/emulator.html#vm-linux) ``to enable VM acceleration.``
     1. We now have to create an instance of a virtual device within Android Studio's ``Virtual Device Manager``. Click on the icon in the menu bar to launch the manager.  
     1. Click the "Create virtual device" button at the bottom of the screen.  
     1. Select the category of device you wish to test on either from the pre-defined devices, or by creating your own hardware profile using "New Hardware Profile". Then click Next.  
