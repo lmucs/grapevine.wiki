@@ -110,7 +110,7 @@ Nicole: choose at least one to research before next meeting
   * Resources
     * [OWASP](https://www.owasp.org/index.php/Main_Page)
     * [Microsoft SDL](https://www.microsoft.com/en-us/sdl/)
-* [Talked about Bobby Tables](https://xkcd.com/)
+* [Talked about Bobby Tables](https://xkcd.com/327/)
 
 ##Meeting
 * Discussed ideas for event objects
