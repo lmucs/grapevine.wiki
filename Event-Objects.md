@@ -4,11 +4,12 @@ Some information should be extractable from all posts/tweets sharing an event. T
 * Title (What is going on)
 * Date(mm/dd/yyyy)
 * Who shared the event
+* * Tag with org name of org that posted?
 * Status: Going to happen, Happening Right Now, Already Happened, Cancelled?
-* Time Until Event?
+* Time Until Event? (easily calculated from date and time of event?)
 * Reference to original post/tweet?
 * Unique ID
-* Time when it was processed
+* Time (Unix Timecode?) when it was processed
 
 Some information is not available/applicable for all events. 
 Event objects can optionally have the following properties:
