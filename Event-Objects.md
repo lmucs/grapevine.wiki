@@ -7,6 +7,8 @@ Some information should be extractable from all posts/tweets sharing an event. T
 * Status: Going to happen, Happening Right Now, Already Happened, Cancelled?
 * Time Until Event?
 * Reference to original post/tweet?
+* Unique ID
+* Time when it was processed
 
 Some information is not available/applicable for all events. 
 Event objects can optionally have the following properties:
