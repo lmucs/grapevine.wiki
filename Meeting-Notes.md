@@ -74,6 +74,32 @@ Nicole: choose at least one to research before next meeting
   * sketch out 2-3 milestones 
   * Nicole: get Twitter API token
 
+#Sunday, September 6, 2015 
+##Meeting - 11:00am
+* Present: everyone, Nicole and Juan through Hangouts
+* **Review of Node and building REST API**
+  * Watched Node.js intro video [CodeSchool NodeJS](https://www.codeschool.com/courses/real-time-web-with-node-js)
+  * Talked through Node.js npm and middleware
+  * Added miranda middleware to server for easy debug and logging
+  * Walked through server.coffee and evaluated what instructions did
+* **Initial social media api sketch**
+![](https://github.com/lmucs/social-feed-calendar/blob/master/images/social-media-api-sketch.JPG)
+
+  * Outlined necessary Facebook Graph API calls
+      * getting ID from page_name
+      * calling page posts and events API ( e.g. -> ../{facebook_ID}/posts/ )
+      * went through necessary parameters
+         * &since={unix timecode}
+         * &limit={int} (max: 100, default: 25)
+  * added this functionality to API together
+  * Repeated steps above for Twitter API
+      * differences in access - OAuth object
+      * similar parameters
+  * TO DO:
+     * Juan: add parameter functionality to API twitter calls
+     * Juaquin/Cameron: clean up Facebook server module
+     * Everybody: research open-source NLP's and external API NLP's
+
 #Tuesday, September 8, 2015
 ##Class
 * Alex Schneider gave a presentation on security.
