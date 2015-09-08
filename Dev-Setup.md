@@ -8,7 +8,8 @@ Google has its own dedicated IDE, built on top of IntelliJ, called [Android Stud
 ### If running on a virtual device
 Running the app on a virtual device is not only good if you don't have an Android device, but it also allows you to simulate how the app will behave and look on a variety of hardware architectures and screen sizes, which is very important in the diverse Android ecosphere. 
  
-Most Intel and AMD processors made during the past few years support Hardware Virtualization Technology, which allows for better support of virtual machines. Follow the instructions [here](http://www.sysprobs.com/disable-enable-virtualization-technology-bios) if you have an AMD or Intel processor for virtual devices to run much more smoothly.  
+Most Intel and AMD processors made during the past few years support Hardware Virtualization Technology, which allows for better support of virtual machines. Follow the instructions [here](http://www.sysprobs.com/disable-enable-virtualization-technology-bios) if you have an AMD or Intel processor for virtual devices to run much more smoothly. 
+ 
 *Note: If you are developing on a Linux machine, you have to take* [a few additional steps](http://developer.android.com/tools/devices/emulator.html#vm-linux) *to enable VM acceleration.*
 
 
