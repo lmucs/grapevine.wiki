@@ -84,7 +84,8 @@ Nicole: choose at least one to research before next meeting
     * [OWASP](https://www.owasp.org/index.php/Main_Page)
     * [Microsoft SDL](https://www.microsoft.com/en-us/sdl/)
 * [Talked about Bobby Tables](https://xkcd.com/)
-## Meeting
+
+##Meeting
 * Discussed ideas for event objects
 * Discussed NLP Apis
 * Discuss what we want to see in the calendar
