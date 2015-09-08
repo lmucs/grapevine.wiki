@@ -21,6 +21,7 @@
   * [You're Welcome JavaScript, signed CoffeeScript](https://www.pandastrike.com/posts/20150203-youre-welcome-javascript)
 
 ## Swift/iOS
+  * [Getting Starting with iOS](https://developer.apple.com/library/ios/referencelibrary/GettingStarted/RoadMapiOS/index.html#//apple_ref/doc/uid/TP40011343)
   * [Swift Tutorial Quick Start](http://www.raywenderlich.com/74438/swift-tutorial-a-quick-start)
   * [iOS Developer Library](https://developer.apple.com/library/ios/navigation/)
 
