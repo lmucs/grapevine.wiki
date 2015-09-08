@@ -1,16 +1,16 @@
-#Android  
+#Android#  
 Google has its own dedicated IDE, built on top of IntelliJ, called [Android Studio](https://developer.android.com/sdk/index.html) for developing for Android. You can use any text editor that you wish, but Android Studio has many powerful tools, including Git integration, virtual device support for testing on a variety of devices and screen sizes, and Android-specific tips, warnings, and syntax highlighting.  
 
 1. To start, download the IDE from the link above and follow the on-screen instructions for adding SDK packages.  
 1. Open up the root directory for the Android client in android studio. You then should see the project appear on the left hand side of the screen.  
-1. There are two options for running the app. You can use Android Studio to either install the app on an Android Device plugged in to your computer, or run an emulator on your computer simulating an Android device.
-##Running on Android Device     
+1. There are two options for running the app. You can use Android Studio to either install the app on an Android Device plugged in to your computer, or run an emulator on your computer simulating an Android device.  
+##Running on Android Device##     
 1. In order to install an app on a physical device, you first need to enable developer options on the   device. Follow the instructions for doing so [here] (http://developer.android.com/tools/device.html#developer-device-options).
 1. Under the Developer options, enable "USB debugging". This allows you to install the app and debug without having to give confirmation each time you re-install and run the app from Android Studio. 
 1. In the menu bar in Android Studio, click either the run or debug button (the green sideways arrow, or the bug picture at the top.  
 1. A screen will pop up saying "Choose device", and the device plugged into the computer should appear.
 1. Make sure the phone is unlocked, click on the device, then click ok. This will install the app on the phone automatically and open the app up. Each time you re-run the app, the latest version will be installed and run.  
-##Running on a virtual device
+##Running on a virtual device##
 Running the app on a virtual device is not only good if you don't have an android device, but it also allows you to simulate how the app will behave and look on a variety of hardware architectures and screen sizes, which is very important in the diverse Android ecosphere.  
 1. Most Intel and AMD processors made during the past few years support Hardware Virtualization Technology, which allows for bbetter support of virtual machines. Follow the instructions [here](http://www.sysprobs.com/disable-enable-virtualization-technology-bios) if you have an AMD or Intel processor for virtual devices to run much more smoothly.  
 ``Note: If you are developing on a Linux machine, you have to take`` [a few additional steps](http://developer.android.com/tools/devices/emulator.html#vm-linux) ``to enable VM acceleration.``
