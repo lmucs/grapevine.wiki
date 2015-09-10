@@ -128,12 +128,12 @@ Nicole: choose at least one to research before next meeting
 ##Meeting @ 9:00am
 * Nicole shared calendar designs and theme song she created
 * Nicole shared some mockup ideas she had for web app
-* Talked about possibility of google maps integration
+* Rachel Talked about possibility of google maps integration
 * Talked about green/purple color scheme
 * Jeff shared state diagram for user views he created
 ![View State Diagram](https://github.com/lmucs/grapevine/blob/master/images/state-diagram.JPG)
 * Jeff suggested [Backbone.js](http://backbonejs.org/) to Nicole for frontend
-* Discussed code jam for Sunday afternoon (3:00 or 4:00)
+* Rachel discussed code jam for Sunday afternoon (3:00 or 4:00)
 * Discussed possibility of jamming in the Loft sometime :thumbsup:
 * To work on:
   * Jeff and Matt: Investigate calendar packages for IOS and Android, start working on login screen view
