@@ -123,3 +123,20 @@ Nicole: choose at least one to research before next meeting
     * Identifies all relevant information (time, location, etc)
   * Nicole will post calendar for us to see
   * Juan will show some concept art
+
+#Thursday September 10
+##Meeting @ 9:00am
+* Nicole shared calendar designs and theme song she created
+* Nicole shared some mockup ideas she had for web app
+* Talked about possibility of google maps integration
+* Talked about green/purple color scheme
+* Jeff shared state diagram for user views he created
+* Jeff suggested [Backbone.js](http://backbonejs.org/) to Nicole for frontend
+* Discussed code jam for Sunday afternoon (3:00 or 4:00)
+* Discussed possibility of jamming in the Loft sometime :thumbsup:
+To work on:
+* Jeff and Matt: Play around with calendar sdks for IOS and Android
+* Nicole: design Some mockups for login screen
+
+##Class
+*Agile / scrum lecture by Augie Alzuabi from Symantec
