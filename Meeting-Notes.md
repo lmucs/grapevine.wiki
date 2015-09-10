@@ -136,8 +136,8 @@ Nicole: choose at least one to research before next meeting
 * Discussed code jam for Sunday afternoon (3:00 or 4:00)
 * Discussed possibility of jamming in the Loft sometime :thumbsup:
 * To work on:
-* Jeff and Matt: Investigate calendar packages for IOS and Android, start working on login screen view
-* Nicole: design Some mockups for login screen
+  * Jeff and Matt: Investigate calendar packages for IOS and Android, start working on login screen view
+  * Nicole: design Some mockups for login screen
 
 ##Class
-*Agile / scrum lecture by Augie Alzuabi from Symantec
+* Agile / scrum lecture by Augie Alzuabi from Symantec
