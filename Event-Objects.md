@@ -20,3 +20,4 @@ Event objects can optionally have the following properties:
 * Duration (requires the start time field)
 * Repetition?
 * Social Media links?
+* URL
