@@ -11,6 +11,7 @@ Some information should be extractable from all posts/tweets sharing an event. T
 * Unique ID
 * Time (Unix Timecode?) when it was processed
 
+
 Some information is not available/applicable for all events. 
 Event objects can optionally have the following properties:
 * Location
@@ -18,3 +19,4 @@ Event objects can optionally have the following properties:
 * Start Time (hour, min)
 * Duration (requires the start time field)
 * Repetition?
+* Social Media links?
