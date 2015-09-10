@@ -131,9 +131,10 @@ Nicole: choose at least one to research before next meeting
 * Talked about possibility of google maps integration
 * Talked about green/purple color scheme
 * Jeff shared state diagram for user views he created
+![](/images/state-diagram.JPG)
 * Jeff suggested [Backbone.js](http://backbonejs.org/) to Nicole for frontend
 * Discussed code jam for Sunday afternoon (3:00 or 4:00)
-* Discussed possibility of jamming in the Loft sometime :thumbsup:
+* Discussed possibility of jamming in the Loft sometime :thumbsup
 To work on:
 * Jeff and Matt: Investigate calendar packages for IOS and Android, start working on login screen view
 * Nicole: design Some mockups for login screen
