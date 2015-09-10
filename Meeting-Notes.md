@@ -128,7 +128,7 @@ Nicole: choose at least one to research before next meeting
 ##Meeting @ 9:00am
 * Nicole shared calendar designs and theme song she created
 * Nicole shared some mockup ideas she had for web app
-* Rachel Talked about possibility of google maps integration
+* Rachel talked about possibility of google maps integration
 * Talked about green/purple color scheme
 * Jeff shared state diagram for user views he created
 ![View State Diagram](https://github.com/lmucs/grapevine/blob/master/images/state-diagram.JPG)
