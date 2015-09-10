@@ -81,7 +81,7 @@ Nicole: choose at least one to research before next meeting
 * **Review of Node and building REST API**
   * Watched Node.js intro video [CodeSchool NodeJS](https://www.codeschool.com/courses/real-time-web-with-node-js)
   * Talked through Node.js npm and middleware
-  * Added miranda middleware to server for easy debug and logging
+  * Added morgan middleware to server for easy debug and logging
   * Walked through server.coffee and evaluated what instructions did
 * **Initial social media api sketch**
 ![](https://github.com/lmucs/social-feed-calendar/blob/master/images/social-media-api-sketch.JPG)
