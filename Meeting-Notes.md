@@ -141,3 +141,13 @@ Nicole: choose at least one to research before next meeting
 
 ##Class
 * Agile / scrum lecture by Augie Alzuabi from Symantec
+
+#Sunday September 13
+##Meeting
+* Rachel reviewed work on API
+* Jeff gave introduction on Android
+* Talked about ideas for database:
+  * We need to provide users id and authorization tokens
+  * Way to find events associated with a user
+  * List of feeds the user is following
+  * Add/Remove feeds to follow
