@@ -1,5 +1,5 @@
 # Open Source NLP's (info from [opensource-nlp-tools](http://opensource.com/business/15/7/five-open-source-nlp-tools))
-## Things in bold are top resources
+### Things in bold are top resources
 
 1. **[Stanford's Core NLP Suite](http://nlp.stanford.edu/software/corenlp.shtml)** - A GPL-licensed framework of tools for processing English, Chinese, and Spanish. Includes tools for tokenization (splitting of text into words), part of speech tagging, grammar parsing (identifying things like noun and verb phrases), named entity recognition, and more. Once you've got the basics, be sure to check out the other projects from the same group at Stanford.
 
@@ -7,11 +7,11 @@
 
 3. **[Twitter-NLP for Events](https://github.com/aritter/twitter_nlp)** - Users of Social Networking sites frequently discuss events which will occur in the near future. By annotating Named Entities and resolving temporal expressions (for example "next Friday"), we are able to automatically extract a calendar of popular events occurring in the near future from Twitter.    [Check out Demo](http://statuscalendar.com/)
 
-3. [Apache Lucene and Solr](http://lucene.apache.org/) While not technically targeted at solving NLP problems, Lucene and Solr contain a powerful number of tools for working with text ranging from advanced string manipulation utilities to powerful and flexible tokenization libraries to blazing fast libraries for working with finite state automatons. On top of it all, you get a search engine for free!
+4. [Apache Lucene and Solr](http://lucene.apache.org/) While not technically targeted at solving NLP problems, Lucene and Solr contain a powerful number of tools for working with text ranging from advanced string manipulation utilities to powerful and flexible tokenization libraries to blazing fast libraries for working with finite state automatons. On top of it all, you get a search engine for free!
 
-4. [Apache OpenNLP](http://opennlp.apache.org/) Using a different underlying approach than Stanford's library, the OpenNLP project is an Apache-licensed suite of tools to do tasks like tokenization, part of speech tagging, parsing, and named entity recognition. While not necessarily state of the art anymore in its approach, it remains a solid choice that is easy to get up and running.
+5. [Apache OpenNLP](http://opennlp.apache.org/) Using a different underlying approach than Stanford's library, the OpenNLP project is an Apache-licensed suite of tools to do tasks like tokenization, part of speech tagging, parsing, and named entity recognition. While not necessarily state of the art anymore in its approach, it remains a solid choice that is easy to get up and running.
 
-5. [GATE and Apache UIMA](https://gate.ac.uk/) As your processing capabilities evolve, you may find yourself building complex NLP workflows which need to integrate several different processing steps. In these cases, you may want to work with a framework like GATE or UIMA that standardizes and abstracts much of the repetitive work that goes into building a complex NLP application.
+6. [GATE and Apache UIMA](https://gate.ac.uk/) As your processing capabilities evolve, you may find yourself building complex NLP workflows which need to integrate several different processing steps. In these cases, you may want to work with a framework like GATE or UIMA that standardizes and abstracts much of the repetitive work that goes into building a complex NLP application.
 
 # "Free" NLP API Services
 
