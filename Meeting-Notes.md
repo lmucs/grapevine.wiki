@@ -151,3 +151,16 @@ Nicole: choose at least one to research before next meeting
   * Way to find events associated with a user
   * List of feeds the user is following
   * Add/Remove feeds to follow
+
+#Tuesday September 15
+## Meeting
+*Decided to use Unix timestamp
+  * universal, would work on all platforms iOS, Android, Web
+*Cameron made a list of about 100 tweets and Facebook page posts for a sample dataset
+*NLP update
+  *finding it hard for Meaningcloud to pickup dates
+  *NLTK - Cameron's gonna test it out with the its date package this week
+  *Prioritize generating events from post (doesn't necessarily have to be exactly correct just make sure we can throw out some of the garbage)
+  *Joaquin - Stanford NLP might not work, it doesn't work for holidays (ex: BBQ on Memorial Day)
+*API almost good to go for front end to start working with
+* Dr. Toal is giving a Git talk today
