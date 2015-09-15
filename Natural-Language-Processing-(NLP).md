@@ -22,3 +22,17 @@
 # Implementation Ideas
 
 We're unlikely to find a single API that will extract all relevant information from the data. We might have a pipeline of different, specialized APIs to extract information. For example, we could run text through dateutil, a python library which extracts dates, and then pass it to meaningcloud, which will produce tags such as food or sports. Doing this will ensure we find more data, although it's possible to have discrepancies in the extracted data.
+
+# Evaluations of Different APIs
+### dateutil - python date parser
+
+dateutil is a Python library that extracts dates from strings. 
+Usage:
+``` python
+from dateutil.relativedelta import *
+from dateutil.easter import *
+from dateutil.rrule import *
+from dateutil.parser import *
+from datetime import *
+date = parse("String with some date like Wednesday Sep 16 at 5pm", fuzzy=True)
+```
