@@ -36,3 +36,16 @@ from dateutil.parser import *
 from datetime import *
 date = parse("String with some date like Wednesday Sep 16 at 5pm", fuzzy=True)
 ```
+
+Unfortunately, if we have multiple dates, we only keep the last one:
+
+```python
+>>> mydate = parse("tonight at 7pm and tomorrow at 10am and Wednesday Sept 16, 2015 at 2pm", fuzzy=True)
+>>> mydate
+datetime.datetime(2015, 9, 16, 14, 0)
+```
+
+Pros: 
+* Can extract dates from strings
+Cons:
+* Only finds one date at a time
