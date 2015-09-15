@@ -18,3 +18,7 @@
 1. _FREE BOOK_ **[_Natural Language Processing with Python_](http://www.nltk.org/book_1ed/)** by Steven Bird, Ewan Klein, and Edward Loper is the definitive guide for NLTK, walking users through tasks like classification, information extraction and more.
 2. Written by Drew Farris, Tom Morton and yours truly, [_Taming Text_](http://www.manning.com/ingersoll/) is aimed at programmers getting started in NLP and Search. Each chapter explains the concepts behind functionality like search, named entity recognition, clustering, and classification. Each chapter also shows working examples using well-known open source projects.
 3. If academic rigor is what you are looking for, Christoph Manning and Hinrich Schütz's [_Foundations of Statistical Natural Language Processing_](http://nlp.stanford.edu/fsnlp/) is great place to start. It not only explains the concepts behind many of the techniques of NLP, but provides the math to back it up.
+
+# Implementation Ideas
+
+We're unlikely to find a single API that will extract all relevant information from the data. We might have a pipeline of different, specialized APIs to extract information. For example, we could run text through dateutil, a python library which extracts dates, and then pass it to meaningcloud, which will produce tags such as food or sports. Doing this will ensure we find more data, although it's possible to have discrepancies in the extracted data.
