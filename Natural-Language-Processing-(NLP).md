@@ -144,13 +144,13 @@ Tue Sep 15 2015 01:00:00 GMT-0700 (PDT)
 ```
 
 Pros:
-*Can recognize multiple events in one string
-*Can be customized to recognize specific events (example can be found in the project's wiki)
-*Output can be refined too
+* Can recognize multiple events in one string
+* Can be customized to recognize specific events (example can be found in the project's wiki)
+* Output can be refined too
 
 Cons:
-*Takes the word 'today' by itself as an event in itself (can easily be ignored)
-*Doesn't recognize an end time that goes to the next day as belonging to the next day. For example, The C-Lion event goes from 11am-1am, but chrono interprets the end date as being the same day than the start date
+* Takes the word 'today' by itself as an event in itself (can easily be ignored)
+* Doesn't recognize an end time that goes to the next day as belonging to the next day. For example, The C-Lion event goes from 11am-1am, but chrono interprets the end date as being the same day than the start date
 
 
 
