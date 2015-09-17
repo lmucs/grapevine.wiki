@@ -64,6 +64,22 @@ Unfortunately, if a number is not followed by an am or pm, it will not be recogn
 datetime.datetime(2015, 9, 17, 0, 0) # Today was captured, 4pm was not.
 ```
 
+In this example, the string cannot be parsed because the 12 is not followed by an am or pm.
+```python
+>>> mydate = parse("SFTV students! Head over to the lawn in front of Comm Arts for today's learn about the various organizations, programs, events, and get to know your fellow students! 12-1:30pm",fuzzy=True)
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+  File "dateutil/parser.py", line 1008, in parse
+    return DEFAULTPARSER.parse(timestr, **kwargs)
+  File "dateutil/parser.py", line 404, in parse
+    ret = default.replace(**repl)
+ValueError: hour must be in 0..23
+
+# 12 has been changed to 12pm
+>>> mydate = parse("SFTV students! Head over to the lawn in front of Comm Arts for today's learn about the various organizations, programs, events, and get to know your fellow students! 12pm-1:30pm",fuzzy=True)
+datetime.datetime(2015, 9, 17, 12, 0, tzinfo=tzoffset(None, -5400))
+```
+
 This library cannot recognize times in the form of "x mins from now".
 
 ```python
