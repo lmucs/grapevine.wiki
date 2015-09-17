@@ -37,6 +37,53 @@ from datetime import *
 date = parse("String with some date like Wednesday Sep 16 at 5pm", fuzzy=True)
 ```
 
+This library seems promising for finding start times.
+
+```python
+>>> date1 = parse("The pool @BurnsRecCenter is open tomorrow, 8/30 from 3pm-5pm for #LMU19! Sign the waiver at Family Fest!", fuzzy=True)
+>>> date1
+datetime.datetime(2015, 8, 30, 15, 0, tzinfo=tzoffset(None, -18000)) # Start time was captured
+>>> date2 = parse("The Black Heritage Poetry Slam is this Thursday from 7:00-10:00 PM in the Living Room! @LMUEIS", fuzzy=True)
+>>> date2
+datetime.datetime(2015, 9, 17, 19, 0, tzinfo=tzoffset(None, -36000))
+```
+
+If no data is found it will simply return the current date. Note that the time of day is the beginning of the day.
+
+```python
+>>> date = parse("Win a Chipotle gift card! Follow LMU Seaver on Instagram, post your pic of the new building and tag it #lmuseaver!", fuzzy=True)
+>>> date
+datetime.datetime(2015, 9, 17, 0, 0)
+```
+
+Unfortunately, if a number is not followed by an am or pm, it will not be recognized as a time. We might be able to fix this ourselves.
+
+```python
+>>> date = parse("#GAMEDAY at Sullivan today at 4! Come out and support for our first home game of the season against Bucknell!", fuzzy=True)
+>>> date
+datetime.datetime(2015, 9, 17, 0, 0) # Today was captured, 4pm was not.
+```
+
+This library cannot recognize times in the form of "x mins from now".
+
+```python
+>>> date = parse("Lions in black uniforms for first time. Ever. Tipoff in 22 min", fuzzy=True)
+>>> date
+datetime.datetime(2015, 9, 22, 0, 0)
+```
+
+It seems like hashtags and screen names cause trouble for the parser:
+
+```python
+>>> date = parse("Lions in black uniforms for first time. Ever. #GAMEDAY. Tipoff in 22 min on @kxlu889 #LMULions #WCCHoops", fuzzy=True)
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+  File "dateutil/parser.py", line 1008, in parse
+    return DEFAULTPARSER.parse(timestr, **kwargs)
+  File "dateutil/parser.py", line 404, in parse
+    ret = default.replace(**repl)
+ValueError: month must be in 1..12
+```
 Unfortunately, if we have multiple dates, we only keep the last one:
 
 ```python
@@ -47,9 +94,10 @@ datetime.datetime(2015, 9, 16, 14, 0)
 
 Pros: 
 * Can extract dates from strings
-
+* Can find start times
 Cons:
 * Only finds one date at a time
+* All times need to be in the form -pm or -am.
 
 ### chrono-node
 Chrono is a natural language date parser in Javascript, designed for extracting date information from any given test. 
