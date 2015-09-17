@@ -8,7 +8,7 @@ the ability for group users to add an organization and add custom events for oth
 may also support the ability for users to edit event information or delete events in their private view.
 
 The following diagram represents Grapevine:
-
+.. image:: https://raw.githubusercontent.com/lmucs/grapevine/images/GrapevineSecurityModelDiagram.png
 
 
 Assets
