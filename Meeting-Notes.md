@@ -177,3 +177,6 @@ Nicole: choose at least one to research before next meeting
     * put a rar file into the outlook picture folder
     * would retrieve with a simple GET
   * Chinese hackers don't attack on Chinese New Year
+*Narrowed down to 2 NLPs
+*HTTP set up going to try to start hitting it from client sie
+*gonna get Rally going in the next few days
