@@ -95,6 +95,7 @@ datetime.datetime(2015, 9, 16, 14, 0)
 Pros: 
 * Can extract dates from strings
 * Can find start times
+
 Cons:
 * Only finds one date at a time
 * All times need to be in the form -pm or -am.
