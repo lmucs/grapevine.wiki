@@ -164,3 +164,16 @@ Nicole: choose at least one to research before next meeting
   * Joaquin - Stanford NLP might not work, it doesn't work for holidays (ex: BBQ on Memorial Day)
 * API almost good to go for front end to start working with
 * Dr. Toal is giving a Git talk today
+
+#Thursday September 17
+## Class
+* Jerry from CrowdStrike
+  * talk about cybersecurity
+  * don't store passwords in cache (that means you Windows)
+  * authentication, logs, access tokens, all good things to have
+  * China Chopper
+     * one line of code hidden away somewhere
+  * Outlook
+    * put a rar file into the outlook picture folder
+    * would retrieve with a simple GET
+  * Chinese hackers don't attack on Chinese New Year
