@@ -117,7 +117,7 @@ Cons:
 * All times need to be in the form -pm or -am.
 
 ### chrono-node
-Chrono is a natural language date parser in Javascript, designed for extracting date information from any given test. (https://github.com/wanasit/chrono)[https://github.com/wanasit/chrono]
+Chrono is a natural language date parser in Javascript, designed for extracting date information from any given test. [Source Code](https://github.com/wanasit/chrono)
 
 Setup:
 *Node.js*
@@ -216,5 +216,4 @@ Pros:
 Cons:
 * Takes the word 'today' by itself as an event in itself (can easily be ignored)
 * Doesn't recognize an end time that goes to the next day as belonging to the next day. For example, The C-Lion event goes from 11am-1am, but chrono interprets the end date as being the same day than the start date
-
 
