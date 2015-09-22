@@ -9,7 +9,7 @@ We switched to Pivotal Tracker because it kept the functionality of adding user 
 
 # Agile Development Resources
 ## Example user stories
-Format: As a <type of user>, I want <some goal> so that <some reason>.
+Format: As a \<type of user\>, I want \<some goal\> so that \<some reason\>.
 * As a power user, I can specify files or folders to backup based on file size, date created and date modified.
 * As a user, I can indicate folders not to backup so that my backup drive isn't filled up with things I don't need saved.
 * As an author, I want the spell checker to ignore words with numbers so that only truly misspelled words are indicated.
