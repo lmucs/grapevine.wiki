@@ -1,1 +1,1 @@
-TODO
+![Example of User Story Mapping](http://ietrsc.org/wp-content/uploads/2014/12/agile-user-story-template-bxrku4rv.jpg)
