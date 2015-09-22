@@ -14,3 +14,37 @@ This page has information on how to use [Chrono-Node](https://github.com/wanasit
     start: { knownValues: [Object], impliedValues: [Object] },
     end: { knownValues: [Object], impliedValues: [Object] } } ]
 ```
+
+## Issues With Chrono
+
+1. In the following example, Chrono will parse the single event into two separate events because of the period.
+``` javascript
+> myDate = chrono.parse("Next Sat. from 11:30-1:30, join LMU\'s second annual Community Open House! RSVPs are encouraged at community@lmu.edu http://t.co/JIZwsotDVZ")
+[ { ref: Tue Sep 22 2015 10:58:04 GMT-0700 (PDT),
+    index: 0,
+    text: 'Next Sat',
+    tags: {},
+    start: { knownValues: [Object], impliedValues: [Object] } },
+  { ref: Tue Sep 22 2015 10:58:04 GMT-0700 (PDT),
+    index: 10,
+    text: 'from 11:30-1:30',
+    tags: { ENTimeExpressionParser: true },
+    start: { knownValues: [Object], impliedValues: [Object] },
+    end: { knownValues: [Object], impliedValues: [Object] } } ]
+```
+
+However, if we remove the period from Sat., we get the single event we desire.
+
+``` javascript
+> myDate = chrono.parse("Next Sat from 11:30-1:30, join LMU\'s second annual Community Open House! RSVPs are encouraged at community@lmu.edu http://t.co/JIZwsotDVZ")
+[ { ref: Tue Sep 22 2015 11:03:06 GMT-0700 (PDT),
+    index: 0,
+    text: 'Next Sat from 11:30-1:30',
+    tags: 
+     { ENTimeExpressionParser: true,
+       ENMergeDateAndTimeRefiner: true },
+    start: { knownValues: [Object], impliedValues: [Object] },
+    end: { knownValues: [Object], impliedValues: [Object] } } ]
+```
+
+We could process the string before passing it to Chrono, removing . from abbreviations.
