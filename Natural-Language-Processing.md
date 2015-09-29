@@ -1,4 +1,5 @@
-# Open Source NLP's (info from [opensource-nlp-tools](http://opensource.com/business/15/7/five-open-source-nlp-tools))
+# Open Source NLP's  
+(info from [opensource-nlp-tools](http://opensource.com/business/15/7/five-open-source-nlp-tools))
 ### Things in bold are top resources
 
 1. **[Stanford's Core NLP Suite](http://nlp.stanford.edu/software/corenlp.shtml)** - A GPL-licensed framework of tools for processing English, Chinese, and Spanish. Includes tools for tokenization (splitting of text into words), part of speech tagging, grammar parsing (identifying things like noun and verb phrases), named entity recognition, and more. Once you've got the basics, be sure to check out the other projects from the same group at Stanford.
