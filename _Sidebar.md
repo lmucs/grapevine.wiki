@@ -2,15 +2,15 @@
 * **[[Home]]**  
 * **[[Meeting Notes]]**  
 * **Design Models**
-  * [[Event Objects]]
+ * [[Event Objects]]
 * **Team Workflow**  
-  * [[Git Workflow]]
-  * [[Task Tracking]]
+ * [[Git Workflow]]
+ * [[Task Tracking]]
 * **Security**
-  * [[Threat Model]]
+ * [[Threat Model]]
 * **Front-End Development**
-  * [[Dev Setup]]
-  * [[Jekyll Tutorial]]  
+ * [[Dev Setup]]
+ * [[Jekyll Tutorial]]  
 * **[[Natural Language Processing]]**
-  * [[Chrono Node]]
+ * [[Chrono Node]]
 * **[[Tutorials and Resources]]**
