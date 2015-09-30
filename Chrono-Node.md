@@ -51,7 +51,7 @@ Fri Sep 12 2014 12:00:00 GMT-0500 (CDT)
 ```
 
 
-###Examples:
+###Examples
 ```javascript
 >var results = chrono.parse('ServeLA is Sept. 19 from 7:30 am-2:00 pm! Sign up for the free event here: http://bit.ly/1JXtzu7 @csa_lmu #ServeLA')
 > results
@@ -117,7 +117,7 @@ Cons:
 * Takes the word 'today' by itself as an event in itself (can easily be ignored)
 * Doesn't recognize an end time that goes to the next day as belonging to the next day. For example, The C-Lion event goes from 11am-1am, but chrono interprets the end date as being the same day than the start date
 
-### Issues With Chrono
+## Issues With Chrono
 
 1. In the following example, Chrono will parse the single event into two separate events because of the period.
 ``` javascript
