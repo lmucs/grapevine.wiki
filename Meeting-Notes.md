@@ -183,6 +183,12 @@ Nicole: choose at least one to research before next meeting
 * gonna get Rally going in the next few days
 
 #Tuesday September 22
+* Decided to go with Pivotal Tracker over Rally
+* Setup Pivotal 
+  * Added everyone to our pivotal page
+  * Added user stories
+* Intro to Swift from Matt 
+
 #Thursday September 24
 * Mark from Google: 
   *beware of compound words (e.g. "white house")
