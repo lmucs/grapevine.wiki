@@ -181,3 +181,17 @@ Nicole: choose at least one to research before next meeting
 * Narrowed down to 2 NLPs
 * HTTP set up going to try to start hitting it from client side
 * gonna get Rally going in the next few days
+
+#Tuesday September 22
+#Thursday September 24
+* Mark from Google: 
+  *beware of compound words (e.g. "white house")
+  *how many tweets would we need for effective clustering?  
+
+#Sunday September 27
+  * blocked by HTTPs  
+
+#Tuesday September 29
+* Toal lecture on networking:
+  * Intro
+  * 7 layers (or alternative 4 layers)
