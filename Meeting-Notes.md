@@ -189,7 +189,6 @@ Nicole: choose at least one to research before next meeting
   * Added user stories
 * Intro to Swift from Matt 
 
-#Tuesday September 22
 #Thursday September 24
 * Mark from Google: 
   *beware of compound words (e.g. "white house")
