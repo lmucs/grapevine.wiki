@@ -189,15 +189,27 @@ Nicole: choose at least one to research before next meeting
   * Added user stories
 * Intro to Swift from Matt 
 
+#Tuesday September 22
 #Thursday September 24
 * Mark from Google: 
   *beware of compound words (e.g. "white house")
   *how many tweets would we need for effective clustering?  
+  *Recommendations: Weka, LDA
 
 #Sunday September 27
-  * blocked by HTTPs  
+  * blocked by HTTPS: Android prevents from using self-signed certificates: There is a way around this but it makes things a lot more complicated
+    * in order to continue progressing, putting HTTPS in the backlog
 
 #Tuesday September 29
 * Toal lecture on networking:
   * Intro
-  * 7 layers (or alternative 4 layers)
+    *networks, internet, the Internet, heterogeneity, security, ARP
+  * Seven layers (or alternative four layers):
+    7. Application
+    6. Presentation
+    5. Session
+    4. Transport
+    3. Network
+    2. Data Link
+    1. Physical
+  * Data and Packet Transmission
