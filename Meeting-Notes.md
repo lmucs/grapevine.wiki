@@ -212,3 +212,33 @@ Nicole: choose at least one to research before next meeting
     2. Data Link
     1. Physical
   * Data and Packet Transmission
+
+# Sunday October 11
+* Meeting with Jeff and Rachel: 
+  * discussion of exactly what kind of data the clients need from the API
+  * Slight altering of the endpoints
+  * deploying to Heroku
+  * code jam
+
+# Tuesday October 13
+* Code jam day in class:
+  * Rachel: further work on the API; deployment of both APIs to Heroku; EER of Postgres Schema; Heroku Postgres add-on; replace spoof DB calls with real ones
+  * Jeff: code jam with Rachel; help to finalize endpoints; Android event feed
+  * Juan: ?
+  * Joaquin: ?
+  * Cameron: ?
+  * Nicole: ?
+  * Matt: ?
+* TODO: everyone write 5 pivotal tasks
+
+# Thursday October 15
+* Lecture with Myron Flickner: an overview of the TrueNorth neuromorphic chip
+  * brain inspired architectures: Neurons, Axons, Synapses, Spikes
+  * chip used to run deep learning algorithms
+  * image classification at a very, very low power consumption
+  * the kind of people IBM is looking for to work on these kind of projects:
+    * background in machine learning is a plus
+    * good background in statistics
+    * developers who have a lot of experience with highly parallel systems
+    * _MOST IMPORTANT_: people who have learned how to teach themselves 
+* TODO: release within the next week
