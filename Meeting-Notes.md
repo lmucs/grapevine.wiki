@@ -219,6 +219,7 @@ Nicole: choose at least one to research before next meeting
   * Slight altering of the endpoints
   * deploying to Heroku
   * code jam
+![EER Diagram](https://github.com/lmucs/grapevine/blob/master/images/EER.png)
 
 # Tuesday October 13
 * Code jam day in class:
