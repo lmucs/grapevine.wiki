@@ -214,8 +214,8 @@ Nicole: choose at least one to research before next meeting
   * Data and Packet Transmission
 
 #Thursday October 8
-* Lecture from Marcello Tallis
-## Machine Learning
+* Lecture from Marcello Tallis 
+##Machine Learning
 * What is Machine Learning?
    * Difficult problems such as recognizing handwritten digits, checking credit card fraud don't know how we solve these in our brain program would be extremely complicated
    * Instead of writing program by hand, we collect examples and specific the correct output
@@ -228,7 +228,7 @@ Nicole: choose at least one to research before next meeting
        * unusual patterns of sensor readings nuclear power plant
    * predictions
        * futures stock prices or exchange rates
-* *Def: Constructing and studying methods that learn from and make predictions on data*
+* **Def: Constructing and studying methods that learn from and make predictions on data**
 * Terminology:
    * Observations
    * Features
