@@ -276,3 +276,38 @@ Nicole: choose at least one to research before next meeting
     * developers who have a lot of experience with highly parallel systems
     * _MOST IMPORTANT_: people who have learned how to teach themselves 
 * TODO: release within the next week
+
+# Tuseday October 20  
+### Stand-Up
+* Rachel
+   * Worked with Jeff and got databases deployed on Heroku
+   * Get well soon!
+* Juan
+   * fixed chronos asynch tests
+* Jeff
+   * fixed up Heroku API endpoints on Android
+   * login and error messages are up and running off of Heroku API 
+* Matt
+   * calendar module up and running on iOS - views looking good!
+   * working on fixing API endpoints
+* Nicole
+   * fixing up new Heroku API endpoints for web app
+* Cameron
+   * started branch for classification trainer
+   * basic NLTK import and document function up and running
+   * TODO: organize test data in excel, set up Naive-Bayes, and some others (SVM)
+
+### REST lecture from Dr. Toal   
+<http://cs.lmu.edu/~ray/notes/rest/>   
+Representaional State Transfer  
+* introduced by Roy Fielding  
+
+Important Concepts  
+* Every resource has a (unique) identifier (e.g., URI)
+* Resources are generally nouns. Name your resources accordingly:
+   * Example: http://www.yourcompany.com/products/2443
+   * Non-example: http://www.yourcompany.com/getProduct?id=2443 (THIS IS BAD)
+* HATEOAS stands for Hypertext As The Engine Of Application State. It means that hypertext should be used to find your way through the API.
+* Small, fixed number of verbs
+   * Example: In HTTP, GET, PUT, POST, DELETE, HEAD, OPTIONS, TRACE only!
+   * NO VERBS IN NAMES/RESOURCES! 
