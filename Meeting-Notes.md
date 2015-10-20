@@ -213,6 +213,39 @@ Nicole: choose at least one to research before next meeting
     1. Physical
   * Data and Packet Transmission
 
+#Thursday October 8
+* Lecture from Marcello Tallis
+## Machine Learning
+* What is Machine Learning?
+   * Difficult problems such as recognizing handwritten digits, checking credit card fraud don't know how we solve these in our brain program would be extremely complicated
+   * Instead of writing program by hand, we collect examples and specific the correct output
+   * recognizing patterns:
+       * objects in real scenes
+       * facial identities
+       * spoken words
+   * Recognizing anomalies
+       * unusual sequences for credit card transactions
+       * unusual patterns of sensor readings nuclear power plant
+   * predictions
+       * futures stock prices or exchange rates
+* *Def: Constructing and studying methods that learn from and make predictions on data*
+* Terminology:
+   * Observations
+   * Features
+   * Labels
+   * Training vs Test Data
+* Two common ways:
+   * supervised learning - we know training data labels
+   * unsupervised learning - unlabeled observations
+   * supervised learning: classification, regression - labels are continuous
+   * unsupervised learning - clustering, dimensionality eduction
+* supervised learning pipeline - 
+   1. obtain raw data
+   2. feature extraction - initial observations, incorporate domain knowledge
+   3. supervised learning - run labeled data through learning algorithm
+   4. evaluation - how do me determine the quality of the model, we evaluate, test with test data, don't like then we iterate
+   5. predict - once we have our model we can predict other data
+
 # Sunday October 11
 * Meeting with Jeff and Rachel: 
   * discussion of exactly what kind of data the clients need from the API
