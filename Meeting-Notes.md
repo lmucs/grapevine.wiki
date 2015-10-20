@@ -214,8 +214,9 @@ Nicole: choose at least one to research before next meeting
   * Data and Packet Transmission
 
 #Thursday October 8
-* Lecture from Marcello Tallis 
-##Machine Learning
+* Lecture from Marcello Tallis
+
+## Machine Learning
 * What is Machine Learning?
    * Difficult problems such as recognizing handwritten digits, checking credit card fraud don't know how we solve these in our brain program would be extremely complicated
    * Instead of writing program by hand, we collect examples and specific the correct output
