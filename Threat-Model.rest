@@ -18,7 +18,7 @@ Assets
 * PII
 
   * Real name
-  * Address
+  * Email Address
 
 * User data
 
