@@ -311,3 +311,14 @@ Important Concepts
 * Small, fixed number of verbs
    * Example: In HTTP, GET, PUT, POST, DELETE, HEAD, OPTIONS, TRACE only!
    * NO VERBS IN NAMES/RESOURCES! 
+
+# Thursday October 22 
+### Threat Model Discussion
+*Memory space
+    *Turn on randomizing memory space in Unreal Engine to prevent users from creating cheats
+*Database
+    *Make sure the database is encrypted at rest and during game
+    *Research and map out how the game interacts with the database
+*Source code protection
+    *Look into how Unreal packages the source code to make sure that someone cannot take the source code from the webpage and edit it
+
