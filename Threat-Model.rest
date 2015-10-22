@@ -82,9 +82,10 @@ Access Control Matrix
 Existing Countermeasures
 ------------------------
 
-Authentication Tokens   
-***TODO***  
-HTTPS
+* Authentication Tokens  
+ 
+***TODO***   
+* HTTPS   
 
 Threat Tree
 -----------
