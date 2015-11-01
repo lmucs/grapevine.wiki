@@ -312,5 +312,124 @@ Important Concepts
    * Example: In HTTP, GET, PUT, POST, DELETE, HEAD, OPTIONS, TRACE only!
    * NO VERBS IN NAMES/RESOURCES! 
 
+# Thursday October 22
 
+* Jerry came to critique security measures
+* Notes from Jerry for security
+   * TLS for encryption(SSL is no longer safe)
+   * encrpyt postgres database
+   * transfer risk over to server host - SLA
+   * hash and salt passwords (pepper it as well if possible)
+
+# Tuesday October 27
+
+* NVIDIA
+   * HW
+   * SW
+   * Business
+   * Culture
+* Have to look at performance/power
+* Moore's Law -> approaching the end
+   * go back 8 to 10 years -> clock cycle was 3 gHz 
+   * present day -> also 3 gHz
+* Instruction level parallelism that you can't get anything more out of
+   * need results from other pipelines
+* electrically -> voltage leakage
+   * transistor smaller and smaller
+      * comparison: losing electricity with longer extension card
+      * same concept happens at nm level with transistor
+   * as you send more and more power through the transistor, less is used for switching
+* CPU vs GPU
+   * CPU -> 12 to 18 cores
+   * GPU ->
+       * first NVIDA GPU had about 256 cores
+           * openGL and DirectX
+       * today - 3000 cores in them
+* CUDA -> program a GPU - highest level of efficiency 
+   * equivalent program in systems language
+* Amdels Law
+   * any sort of serial code
+   * it will dominate the execution time
+* CPU memory - 25-50 GB/sec for DDR3-DDR4
+* PCI latest - 16 GB/sec peak, 12 GB/sec sustained
+* GPU memory - 288 GB/sec GDDR5
+* 3D ram is new future of memory (8 stacks) -> 1000 GB/sec
+   * through silicon not copper wire
+   * super low power
+* GPU's can get more out of Moore's Law -> because of parallelism
+* languages
+   * many different levels of libraries for different subjects for programming
+   * CUDA, CuDNN, CuFFT, DIGITS
+
+# Thursday October 29
+
+Selected date for presentations   
+Monday, Dec. 14 - 5:00pm
+
+Database Crash Course - Toal   
+* Separate persistence concerns
+* ACID
+   * Atomicity - all or nothing, transacions are atomic
+   * Consistency - all actions preserve constraints
+   * Isolation - can't see intermediate results
+   * Durability - committed transactions withstand crashes
+* BASE
+   * **B**asically **A**vailable - CAP theory (Consistency, availability, partition tolerance)
+      * Partition tolerant - redundancy, keeps database available even with partition
+      * You get 2/3 really - trilemma (can't have consistency with partition tolerance and availability)
+   * **S**oft state
+   * **E**ventual consistency
+* Data Model vs Data System
+   * Model - logical
+      * Big 4
+         * Key-Value
+         * Document
+         * Graph
+         * Relational (most common)
+      * Some others
+         * Column-family
+         * triplestore - semantic processing
+         * Object-Oriented
+      * Historical
+         * Heirarchical
+         * Netwoek
+* Need to index in order to be fast
+   * hash-maps - constant
+   * search trees - logarithmic 
+      * log base 2 of a trillion -> 40
+      * super fast
+* Scaling
+   * vertical scaling - buy a bigger machine
+   * horizontal scaling - spread over lots of machines
+* Key-Value
+   * massive amount of data
+   * see everying by key
+   * REDIS
+      * very common
+      * <http://try.redis.io>
+* Document stores
+   * stores all data of an entity in one place
+   * stores by nesting documents in other documents
+   * really nice for horizontal scaling -> super easy
+   * MongoDB
+      * [Why you should never use MongoDB](http://www.sarahmei.com/blog/2013/11/11/why-you-should-never-use-mongodb/)
+* Graph
+   * Nodes and connections - a network
+   * Neo4J
+      * Neo4J browswer - visualize database
+   * Both nodes and relationship have data
+* Relational Store
+   * tables, primary keys, foreign keys
+   * PostgreSQL
+   * MySQL
+   * don't scale horizontally very well
+* What is NoSQL?
+   * It is a movement
+   * can stand for Not Only SQL or No SQL
+   * kind of a reaction to relational databases dominating
+      * relational databases aren't bad
+      * there are just other things out there
+   * can be scaled out horizontally well
+   * big data
+   * flexible schemas - can add new datatypes and attributes without changing underlying structure
 
