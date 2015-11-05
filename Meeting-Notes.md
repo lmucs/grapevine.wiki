@@ -433,3 +433,14 @@ Database Crash Course - Toal
    * big data
    * flexible schemas - can add new datatypes and attributes without changing underlying structure
 
+# Tuesday November 3
+* Code Jam 
+* Check in with Toal; TODO from Toal:
+  * broader description of the project; paragraph level— small to medium
+  * branching: keeping more up-to-date
+  * need a release
+  * update Pivotal
+
+# Thursday November 5
+* Classification brainstorming: https://docs.google.com/spreadsheets/d/1CUZ5XSmsX2hZNdcOEVVaOEd2Op6KRa4jq-7787CyFoQ/edit#gid=0
+
