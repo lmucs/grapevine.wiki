@@ -444,3 +444,13 @@ Database Crash Course - Toal
 # Thursday November 5
 * Classification brainstorming: https://docs.google.com/spreadsheets/d/1CUZ5XSmsX2hZNdcOEVVaOEd2Op6KRa4jq-7787CyFoQ/edit#gid=0
 
+# Tuesday November 10
+* Uncle Bob on Naming
+  * should reveal intent
+  * true cost of software in maintenance 
+  * names that describe implementation details do NOT describe the intent
+    * names are not for your convenience, they are for communicating your intent
+  * avoid disinformation
+    * one of the worst sins a programmer can commit
+    * example: concrete name to abstract class; 
+  * pronounceable names
