@@ -463,4 +463,5 @@ Database Crash Course - Toal
     * shorter the variable scope, shorter the name; longer the variable scope, longer the name
     * highly visible function/class, shorter the name; not very visible function/scope, longer the name
       * exception: derived classes (start adding adjectives)
+* TODO: clean up bad names in code
   
