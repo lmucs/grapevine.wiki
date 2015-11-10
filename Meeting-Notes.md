@@ -461,5 +461,6 @@ Database Crash Course - Toal
     * booleans should be predicates 
   * Relationship between Scope Length and Name Length
     * shorter the variable scope, shorter the name; longer the variable scope, longer the name
-    * shorter the function/class or not often used, longer the name; longer the function/class or often used, shorter the name
+    * highly visible function/class, shorter the name; not very visible function/scope, longer the name
+      * exception: derived classes (start adding adjectives)
   
