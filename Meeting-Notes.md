@@ -454,3 +454,7 @@ Database Crash Course - Toal
     * one of the worst sins a programmer can commit
     * example: concrete name to abstract class; 
   * pronounceable names
+  * drop silly prefixes; let IDE, compiler, and unit tests do the rest
+  * parts of speech
+    * classes/variables are nouns, methods are verbs
+    * avoid "noise words" (e.g. `info`, `data`, etc.)
