@@ -21,3 +21,9 @@ Event objects can optionally have the following properties:
 * Repetition?
 * Social Media links?
 * URL
+
+UPDATE:
+We will follow the following convention for timestamps:
+* If the start time and end time are the same and the start time is midnight, then the event is all day.
+* If the start time and end time are the same and the start time is NOT midnight, then the event starts at at the start time, but no end time is given.
+* If the start time and end time are not the same, then the event has a start and end time, that should be displayed.
