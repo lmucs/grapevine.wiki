@@ -466,7 +466,7 @@ Database Crash Course - Toal
 * TODO: clean up bad names in code
 
 # Tuesday November 24
-* brian- indie gamer
+* Brian- indie gamer
   * worked at Disney: prototyping engineer
   * now at USC games masters program
 * Resources: 
@@ -490,3 +490,23 @@ Database Crash Course - Toal
   * graphics 
   * UX 
   * senior project skills (working with others, motivation, communicating)
+
+# Thursday December 3
+* Kine Lane: API Evangelist 
+* Technology, politics and business of API
+* Politics
+  * APIs are copyrightable: Oracle vs Google
+  * APIs should be more open and interoperable
+* 18f— agile tech for federal use. Geek squad for US gov
+* Code for America
+* Grant for data cleaning: endless opportunities for spreadsheet to JSON
+* Check out NASA APIs for funsies
+* HTTP literacy needed
+* Collision of hardware vs software notion of an API; SDK vs everything should live in the cloud
+* Shame vs Superpower:
+  * API Design
+  * Monitoring
+  * Performance
+  * Security: Snapchat shaming. A world of unintentional APIs. Security through obscurity is NOT a strategy,
+  * Privacy 
+* [Charles Proxy](https://www.charlesproxy.com/)
