@@ -464,4 +464,29 @@ Database Crash Course - Toal
     * highly visible function/class, shorter the name; not very visible function/scope, longer the name
       * exception: derived classes (start adding adjectives)
 * TODO: clean up bad names in code
-  
+
+# Tuesday November 24
+* brian- indie gamer
+  *worked at Disney: prototyping engineer
+  *now at USC games masters program
+* Resources: 
+  * Game Developer Conference 
+  * IndieCade— useful for reaching out to publishers directly 
+  * Gamedevmap 
+  * International Game Developers Association Los Angeles
+  * Women in Games International— monthly events
+  * Glitch City LA 
+* Advice:
+  * communication is important
+  * code clean
+  * regularly reassess your time 
+  * imposture syndrome is something everyone  
+* Helpful day to day skills:
+  * version control
+  * naming conventions 
+  * comments 
+  * data structures 
+  * algorithms 
+  * graphics 
+  * UX 
+  * senior project skills (working with others, motivation, communicating)
