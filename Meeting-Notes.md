@@ -510,3 +510,7 @@ Database Crash Course - Toal
   * Security: Snapchat shaming. A world of unintentional APIs. Security through obscurity is NOT a strategy,
   * Privacy 
 * [Charles Proxy](https://www.charlesproxy.com/)
+* Content type headers are a commonly misunderstood
+* POSTMAN and Apiary becoming new API IDEs?
+* Preferred tool for generating SDK: APIMATIC
+* API Transformer, Runscope
