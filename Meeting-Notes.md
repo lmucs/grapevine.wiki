@@ -467,8 +467,8 @@ Database Crash Course - Toal
 
 # Tuesday November 24
 * brian- indie gamer
-  *worked at Disney: prototyping engineer
-  *now at USC games masters program
+  * worked at Disney: prototyping engineer
+  * now at USC games masters program
 * Resources: 
   * Game Developer Conference 
   * IndieCade— useful for reaching out to publishers directly 
