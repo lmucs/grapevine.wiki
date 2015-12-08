@@ -514,3 +514,29 @@ Database Crash Course - Toal
 * POSTMAN and Apiary becoming new API IDEs?
 * Preferred tool for generating SDK: APIMATIC
 * API Transformer, Runscope
+
+# Tuesday December 8
+* Ed Bramanti A day in the life
+  * warm up questions
+    *[4] * [4]
+    * type of NaN
+    * "Why am I a “ + type of + “”;
+  * JavaScript: 
+    * Makes you marketable
+    * Node.js lets you start doing server-side work
+  * Go
+    * Fast compile! 
+    * Strongly typed
+    * concurrency 
+  * KoaJS rocks
+
+  * Philosophie
+    * agile: good to be introduced to it in college
+    * "Make it better”
+
+  * How to get a job?
+    * codewars/cracking the coding interview; work in little chunks
+    * read the source code
+    * Introduction to Algorithms
+    * That “whole person” education: communicator, interaction with clients, how would you deal with challenges (be specific!) 
+    * email companies if they have no job listings fitting your qualifications
