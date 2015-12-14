@@ -13,4 +13,6 @@
 **[[Natural Language Processing]]**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Chrono Node]]  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Twitter-NLP]]  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Python NLTK]]  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Scikit Learn]]  
 **[[Tutorials and Resources]]**  
