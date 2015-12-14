@@ -4,7 +4,7 @@ Python Natural Language ToolKit (NLTK) is available at <http://www.nltk.org>. It
 
 Here are some great tutorials to get you started:  
   * [Natural Language Processing with Python](http://www.nltk.org/book_1ed/) (NLTK's open-source book)
-  * [Harrison Kinsley's excellent nltk tutorials] (https://pythonprogramming.net/dashboard/#tab_nltk)
+  * [Harrison Kinsley's excellent nltk video tutorials] (https://pythonprogramming.net/dashboard/#tab_nltk)
 
 ## NLTK in Grapevine
 
