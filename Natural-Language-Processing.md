@@ -1,4 +1,20 @@
-# Open Source NLP's  
+# Our NLP Pipeline
+We ended up using Chrono-Node, Python NLTK, and Scikit-Learn to build our natural language processing pipeline that extracts date/time information and labels events into categories:
+
+Date Extraction  
+  * chrono-node
+     * extracts dates and times, allowing us to decipher which posts are events
+
+Tag Classification
+  * Python NLTK
+    * preprocess text and tokenize
+  * Scikit Learn
+    * convert text to features and build multi-label classifier
+
+Of course before our pipeline was built we went through a lot of research and testing to figure out the best tools for our use.
+
+# Preliminary Research
+## Open Source NLP's  
 (info from [opensource-nlp-tools](http://opensource.com/business/15/7/five-open-source-nlp-tools))
 ### Things in bold are top resources
 
@@ -10,21 +26,21 @@
 5. [Apache OpenNLP](http://opennlp.apache.org/) Using a different underlying approach than Stanford's library, the OpenNLP project is an Apache-licensed suite of tools to do tasks like tokenization, part of speech tagging, parsing, and named entity recognition. While not necessarily state of the art anymore in its approach, it remains a solid choice that is easy to get up and running.
 6. [GATE and Apache UIMA](https://gate.ac.uk/) As your processing capabilities evolve, you may find yourself building complex NLP workflows which need to integrate several different processing steps. In these cases, you may want to work with a framework like GATE or UIMA that standardizes and abstracts much of the repetitive work that goes into building a complex NLP application.
 
-# "Free" NLP API Services
+## "Free" NLP API Services
 
 1. [Meaning Cloud](https://www.meaningcloud.com)
 
-# Book Resources
+## Book Resources
 
 1. _FREE BOOK_ **[_Natural Language Processing with Python_](http://www.nltk.org/book_1ed/)** by Steven Bird, Ewan Klein, and Edward Loper is the definitive guide for NLTK, walking users through tasks like classification, information extraction and more.
 2. Written by Drew Farris, Tom Morton and yours truly, [_Taming Text_](http://www.manning.com/ingersoll/) is aimed at programmers getting started in NLP and Search. Each chapter explains the concepts behind functionality like search, named entity recognition, clustering, and classification. Each chapter also shows working examples using well-known open source projects.
 3. If academic rigor is what you are looking for, Christoph Manning and Hinrich Schütz's [_Foundations of Statistical Natural Language Processing_](http://nlp.stanford.edu/fsnlp/) is great place to start. It not only explains the concepts behind many of the techniques of NLP, but provides the math to back it up.
 
-# Implementation Ideas
+## Implementation Ideas
 
 We're unlikely to find a single API that will extract all relevant information from the data. We might have a pipeline of different, specialized APIs to extract information. For example, we could run text through dateutil, a python library which extracts dates, and then pass it to meaningcloud, which will produce tags such as food or sports. Doing this will ensure we find more data, although it's possible to have discrepancies in the extracted data.
 
-# Evaluations of Different APIs
+## Evaluations of Different APIs
 ### dateutil - python date parser
 
 dateutil is a Python library that extracts dates from strings. 
@@ -217,4 +233,3 @@ Pros:
 Cons:
 * Takes the word 'today' by itself as an event in itself (can easily be ignored)
 * Doesn't recognize an end time that goes to the next day as belonging to the next day. For example, The C-Lion event goes from 11am-1am, but chrono interprets the end date as being the same day than the start date
-
