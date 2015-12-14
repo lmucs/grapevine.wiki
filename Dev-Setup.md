@@ -13,7 +13,4 @@ Most Intel and AMD processors made during the past few years support Hardware Vi
 *Note: If you are developing on a Linux machine, you have to take* [a few additional steps](http://developer.android.com/tools/devices/emulator.html#vm-linux) *to enable VM acceleration.*
 
 
-
 #IOS
-
-#Web
