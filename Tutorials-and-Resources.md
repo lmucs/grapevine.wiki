@@ -34,3 +34,12 @@
 ## Twitter
   * [Twitter API](https://dev.twitter.com/overview/documentation)
   * [Console for testing requests](https://dev.twitter.com/rest/tools/console)
+
+## Python NLTK
+  * [Natural Language Processing with Python](http://www.nltk.org/book_1ed/) (NLTK's open-source book)
+  * [Harrison Kinsley's excellent nltk video tutorials] (https://pythonprogramming.net/dashboard/#tab_nltk)
+
+## Scikit Learn
+  * [Gentle Intro to Machine Learning](http://machinelearningmastery.com/a-gentle-introduction-to-scikit-learn-a-python-machine-learning-library/)
+  * [Scikit's Tutorials](http://scikit-learn.org/stable/tutorial/index.html)
+  * [Harrison Kinsley's scikit video tutorials](https://pythonprogramming.net/sklearn-scikit-learn-nltk-tutorial/)
