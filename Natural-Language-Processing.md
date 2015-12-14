@@ -2,13 +2,13 @@
 We ended up using Chrono-Node, Python NLTK, and Scikit-Learn to build our natural language processing pipeline that extracts date/time information and labels events into categories:
 
 Date Extraction  
-  * chrono-node
+  * [[Chrono Node]]
      * extracts dates and times, allowing us to decipher which posts are events
 
 Tag Classification
-  * Python NLTK
+  * [[Python NLTK]]
     * preprocess text and tokenize
-  * Scikit Learn
+  * [[Scikit Learn]]
     * convert text to features and build multi-label classifier
 
 Of course before our pipeline was built we went through a lot of research and testing to figure out the best tools for our use.
