@@ -19,17 +19,17 @@ Most Intel and AMD processors made during the past few years support Hardware Vi
 The iOS development runs in Xcode on OSX.
 
 1. Make sure you have Xcode installed.
-2. Then install CocoaPods package manager for Swift and Cocoa projects
-```
-sudo gem install cocoapods
-```
-If you do not have Ruby installed, then you can install it with Homebrew.
-```
-brew install ruby
-```
-3. In terminal, cd into the `clients/iOS/Grapevine/` directory and run 
-```
-pod install
-```
+2. Then install CocoaPods package manager for Swift and Cocoa projects  
+   ```
+   sudo gem install cocoapods
+   ```  
+   If you do not have Ruby installed, then you can install it with Homebrew.  
+   ```
+   brew install ruby
+   ```  
+3. In terminal, cd into the `clients/iOS/Grapevine/` directory and run  
+   ```
+   pod install
+   ```  
 4. Now open Xcode and make sure to open the `Grapevine.xcworkspace` file and not the project file.
   * The workspace file will install all package dependencies
