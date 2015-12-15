@@ -3,7 +3,7 @@ Google has its own dedicated IDE, built on top of IntelliJ, called [Android Stud
 
 1. To start, download the IDE from the link above and follow the on-screen instructions for adding SDK packages.  
 1. Click **File -> Open** and find the root directory in your local repository to open it in Android studio. You then should see the project appear on the left hand side of the screen.
-  * Make sure that you open the `clients/Android/Grapevine` directory.  
+  * Make sure that you open the `clients/Android/Grapevine/` directory.  
 1. There are two options for running the app. You can use Android Studio to either install the app on an Android Device plugged in to your computer, or run an emulator on your computer simulating an Android device. Follow [these instructions](https://developer.android.com/training/basics/firstapp/running-app.html) to get Grapevine up and running on either a physical or virtual device.
 
 ### If running on a virtual device
