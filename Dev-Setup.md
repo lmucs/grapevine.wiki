@@ -1,5 +1,5 @@
 # Android #
-Google has its own dedicated IDE, built on top of IntelliJ, called [Android Studio](https://developer.android.com/sdk/index.html) for developing for Android. You can use any text editor or IDE that you wish, but Android Studio has many powerful tools, including Git integration, virtual device support for testing on a variety of devices and screen sizes, and Android-specific tips, warnings, and syntax highlighting.  
+Google has provided developers with [Android Studio](https://developer.android.com/sdk/index.html), a powerful IDE based on Intellij, for developing for Android. You can use any text editor or IDE that you wish, but Android Studio has many powerful tools, including Git integration, virtual device support for testing on a variety of devices and screen sizes, and Android-specific tips, warnings, and syntax highlighting.  
 
 1. To start, download the IDE from the link above and follow the on-screen instructions for adding SDK packages.  
 1. Click **File -> Open** and find the root directory in your local repository to open it in Android studio. You then should see the project appear on the left hand side of the screen.
